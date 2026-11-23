@@ -82,7 +82,7 @@ const seminarSessions = [
   { date: "2026-11-21", label: "11/21（六）台南｜晶英酒店", venue: "tainan" as const },
   { date: "2026-11-25", label: "11/25（三）台北｜忠訓地產會議室", venue: "taipei" as const },
   { date: "2026-12-02", label: "12/2（三）台北｜茹曦酒店", venue: "illume" as const },
-  { date: "2026-12-05", label: "12/5（五）台北｜茹曦酒店", venue: "illume" as const },
+  { date: "2026-12-05", label: "12/5（六）台北｜茹曦酒店", venue: "illume" as const },
   { date: "2026-12-12", label: "12/12（六）林口｜喜來登酒店", venue: "linkou" as const },
 ] as const;
 

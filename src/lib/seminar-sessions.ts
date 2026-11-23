@@ -42,9 +42,9 @@ export const DEFAULT_SEMINAR_SESSIONS: SeminarSessionOption[] = [
   {
     value: "2026-12-05-taipei",
     date: "2026-12-05",
-    label: "12/5（五）14:00— 台北｜茹曦酒店",
-    labelJa: "12/5（金）14:00— 台北｜茹曦ホテル",
-    labelEn: "Fri, Dec 5, 2:00 PM — Taipei | illumé Taipei",
+    label: "12/5（六）14:00— 台北｜茹曦酒店",
+    labelJa: "12/5（土）14:00— 台北｜茹曦ホテル",
+    labelEn: "Sat, Dec 5, 2:00 PM — Taipei | illumé Taipei",
   },
   {
     value: "2026-12-12-linkou",
