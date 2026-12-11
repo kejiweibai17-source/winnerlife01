@@ -134,7 +134,7 @@ export default function SeminarRegistrationSection() {
     phone: "",
     email: "",
     guests: form.guestOptions[0],
-    session: "",
+    session: sessionOptions.length === 1 ? sessionOptions[0].value : "",
     note: "",
   });
   const [submitted, setSubmitted] = useState(false);

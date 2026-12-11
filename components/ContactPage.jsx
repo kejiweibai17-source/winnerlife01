@@ -238,7 +238,7 @@ export default function ContactPage() {
   const [form, setForm] = useState({
     name: "",
     salutation: "",
-    session: "",
+    session: sessionOptions.length === 1 ? sessionOptions[0].value : "",
     region: "",
     guests: "1",
     phone: "",

@@ -42,59 +42,15 @@ export const landingPage01Seo = {
   ogImageHeight: 630,
 } as const;
 
-const seminarVenues = {
-  taipei: {
-    name: "忠訓地產會議室",
-    streetAddress: "南京東路四段1號4樓",
-    addressLocality: "松山區",
-    addressRegion: "台北市",
-    postalCode: "105",
-    addressCountry: "TW",
-  },
-  tainan: {
-    name: "台南晶英酒店 2F 府城會A",
-    streetAddress: "請依報名通知為準",
-    addressLocality: "台南市",
-    addressRegion: "台南市",
-    postalCode: "700",
-    addressCountry: "TW",
-  },
-  illume: {
-    name: "茹曦酒店",
-    streetAddress: "請依報名通知為準",
-    addressLocality: "台北市",
-    addressRegion: "台北市",
-    postalCode: "104",
-    addressCountry: "TW",
-  },
-  linkou: {
-    name: "林口喜來登酒店",
-    streetAddress: "請依報名通知為準",
-    addressLocality: "林口區",
-    addressRegion: "新北市",
-    postalCode: "244",
-    addressCountry: "TW",
-  },
-} as const;
-
-const seminarSessions = [
-  { date: "2026-11-20", label: "11/20（五）台北｜忠訓地產會議室", venue: "taipei" as const },
-  { date: "2026-11-21", label: "11/21（六）台南｜晶英酒店", venue: "tainan" as const },
-  { date: "2026-11-25", label: "11/25（三）台北｜忠訓地產會議室", venue: "taipei" as const },
-  { date: "2026-12-02", label: "12/2（三）台北｜茹曦酒店", venue: "illume" as const },
-  { date: "2026-12-05", label: "12/5（六）台北｜茹曦酒店", venue: "illume" as const },
-  { date: "2026-12-12", label: "12/12（六）林口｜喜來登酒店", venue: "linkou" as const },
-] as const;
-
 const faqItems = [
   {
     question: "海外置產說明會是否免費參加？",
     answer: "是的，海外置產說明會免費參加，名額有限，建議提前預約席次。",
   },
   {
-    question: "說明會在哪裡舉辦？",
+    question: "目前有哪些諮詢方式？",
     answer:
-      "說明會於台北忠訓地產會議室／茹曦酒店、台南晶英酒店、林口喜來登酒店舉辦，場地以當期公告為準，請依報名場次前往。",
+      "目前提供【私人諮詢服務】，採預約制。填寫表單後，專員將與您聯繫並安排諮詢時間與地點（台北市松山區南京東路四段1號4樓）。",
   },
   {
     question: "說明會會分享哪些內容？",
@@ -199,71 +155,6 @@ export function getLandingPage01JsonLd() {
     ],
   };
 
-  const seminarEvents = seminarSessions.map((session, index) => {
-    const venue = seminarVenues[session.venue];
-    return {
-      "@type": "BusinessEvent",
-      "@id": `${pageUrl}#seminar-${index + 1}`,
-      name: `海外置產說明會｜${session.label}`,
-      description:
-        "90 分鐘專業解析東京不動產市場、稅務與持有成本、資產配置策略，由海外置產專家親自講解。",
-      startDate: `${session.date}T13:30:00+08:00`,
-      endDate: `${session.date}T15:00:00+08:00`,
-      eventStatus: "https://schema.org/EventScheduled",
-      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      image: ogImageUrl,
-      url: `${pageUrl}#SeminarRegistrationForm`,
-      location: {
-        "@type": "Place",
-        name: venue.name,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: venue.streetAddress,
-          addressLocality: venue.addressLocality,
-          addressRegion: venue.addressRegion,
-          postalCode: venue.postalCode,
-          addressCountry: venue.addressCountry,
-        },
-      },
-      organizer: {
-        "@type": "Organization",
-        "@id": orgId(),
-        name: siteConfig.name,
-        url: siteUrl,
-        email: siteConfig.email,
-        telephone: siteConfig.taipeiPhone,
-      },
-      performer: {
-        "@type": "Organization",
-        "@id": orgId(),
-        name: siteConfig.name,
-      },
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "TWD",
-        availability: "https://schema.org/LimitedAvailability",
-        url: `${pageUrl}#SeminarRegistrationForm`,
-        validFrom: "2026-06-01",
-      },
-      isAccessibleForFree: true,
-      inLanguage: "zh-TW",
-      about: [{ "@id": listingId() }, { "@id": propertyPlaceId() }],
-    };
-  });
-
-  const seminarList = {
-    "@type": "ItemList",
-    "@id": `${pageUrl}#seminars`,
-    name: "海外置產說明會場次",
-    numberOfItems: seminarEvents.length,
-    itemListElement: seminarEvents.map((event, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      item: { "@id": event["@id"] },
-    })),
-  };
-
   const webPage = {
     "@type": "WebPage",
     "@id": webpageId,
@@ -298,7 +189,7 @@ export function getLandingPage01JsonLd() {
       name: section.name,
       url: `${pageUrl}${section.url}`,
     })),
-    mainEntity: { "@id": seminarList["@id"] },
+    mainEntity: { "@id": `${pageUrl}#faq` },
     relatedLink: [homeUrl],
     speakable: {
       "@type": "SpeakableSpecification",
@@ -343,8 +234,6 @@ export function getLandingPage01JsonLd() {
       listing,
       residence,
       ...getPropertyGeoGraph("zh"),
-      seminarList,
-      ...seminarEvents,
       faqPage,
       contactPoint,
     ],

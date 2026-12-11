@@ -2279,7 +2279,7 @@
   "contactPage": {
     "seo": {
       "title": "Contact Us & Seminar Registration | OK PRIME Shirokane-Takanawa",
-      "description": "WinnerLife's Japan property seminars for OK PRIME Shirokane-Takanawa (5-5-10 Mita, Minato-ku) — now open in Taipei (WinnerLife / illumé), Tainan (Silks Place), and Linkou (Sheraton). Get an in-depth look at the Minato City property market, regulations, taxes and investment trends. Now accepting seminar registrations, property inquiries and model unit viewing bookings.",
+      "description": "WinnerLife's private consultation service for OK PRIME Shirokane-Takanawa (5-5-10 Mita, Minato-ku) — now taking appointments. Get an in-depth look at the Minato City property market, regulations, taxes and investment trends. Now accepting private consultations, property inquiries and model unit viewing bookings.",
       "keywords": [
         "OK PRIME",
         "Shirokane-Takanawa",
@@ -2326,7 +2326,7 @@
       "ctaPrimary": "Register Now",
       "ctaLine": "One-on-One Chat on LINE",
       "tickerLabel": "NEWS",
-      "tickerText": "⇝ New sessions: Nov 20 & 25 Taipei WinnerLife, Nov 21 Tainan, Dec 2 & 5 illumé, Dec 12 Linkou — seats limited ⇜"
+      "tickerText": "⇝ [Private Consultation Service] now taking appointments — one-on-one at a time that suits you ⇜"
     },
     "intro": {
       "watermark": "PHILOSOPHY",
@@ -2396,78 +2396,31 @@
     "seminars": {
       "label": "OK PRIME",
       "heading": "[Japan | Property Investment Seminar]",
-      "note": "These seminars focus on buying property in Minato City, Tokyo. Please choose the session you'd like to attend by date.",
+      "note": "We currently offer a private consultation service by appointment. An advisor will arrange a one-on-one session at a time that suits you.",
       "sessions": [
         {
           "label": "Minato City, Tokyo",
-          "title": "Minato City Property Seminar — Taipei WinnerLife",
+          "title": "[Private Consultation Service]",
           "image": "/images/concept/001.png",
           "dates": [
-            "» Taipei",
-            "📍 WinnerLife Conference Room",
+            "» By appointment · One-on-one",
+            "📍 WinnerLife",
             "4F, No. 1, Sec. 4, Nanjing E. Rd., Songshan Dist., Taipei City",
-            "| Fri, Nov 20, 2:00 PM",
-            "| Wed, Nov 25, 2:00 PM"
+            "| An advisor will contact you to schedule a time"
           ],
-          "ctaAria": "Register for the Taipei WinnerLife session"
-        },
-        {
-          "label": "Minato City, Tokyo",
-          "title": "Minato City Property Seminar — Tainan",
-          "image": "/images/architecture/sk-building-02.jpg",
-          "dates": [
-            "» Tainan",
-            "📍 Silks Place Tainan 2F",
-            "| Sat, Nov 21, 2:00 PM"
-          ],
-          "ctaAria": "Register for the Tainan session"
-        },
-        {
-          "label": "Minato City, Tokyo",
-          "title": "Minato City Property Seminar — Taipei illumé",
-          "image": "/images/concept/001.png",
-          "dates": [
-            "» Taipei",
-            "📍 illumé Taipei",
-            "| Wed, Dec 2, 2:00 PM",
-            "| Sat, Dec 5, 2:00 PM"
-          ],
-          "ctaAria": "Register for the Taipei illumé session"
-        },
-        {
-          "label": "Minato City, Tokyo",
-          "title": "Minato City Property Seminar — Linkou",
-          "image": "/images/architecture/sk-building-02.jpg",
-          "dates": [
-            "» Linkou",
-            "📍 Sheraton Linkou",
-            "| Sat, Dec 12, 2:00 PM"
-          ],
-          "ctaAria": "Register for the Linkou session"
+          "ctaAria": "Book a private consultation"
         }
       ]
     },
     "venues": {
-      "heading": "— Venues —",
+      "heading": "— Consultation Location —",
       "linePrefix": "Click to add the",
       "lineLink": "WinnerLife official LINE account",
       "lineSuffix": "for a one-on-one consultation",
       "items": [
         {
-          "city": "[Taipei · WinnerLife]",
-          "address": "📍 WinnerLife Conference Room\n4F, No. 1, Sec. 4, Nanjing E. Rd., Songshan Dist., Taipei City"
-        },
-        {
-          "city": "[Tainan]",
-          "address": "📍 Silks Place Tainan 2F"
-        },
-        {
-          "city": "[Taipei · illumé]",
-          "address": "📍 illumé Taipei"
-        },
-        {
-          "city": "[Linkou]",
-          "address": "📍 Sheraton Linkou"
+          "city": "[Private Consultation Service]",
+          "address": "📍 WinnerLife\n4F, No. 1, Sec. 4, Nanjing E. Rd., Songshan Dist., Taipei City"
         }
       ]
     },
@@ -2477,8 +2430,8 @@
       "note": "Please fill in the details below and we'll contact you within one business day to confirm your session.",
       "name": "Full Name",
       "salutation": "Title",
-      "session": "Minato City Property Seminar",
-      "sessionHint": "* Please select the date and session you'd like to attend",
+      "session": "Consultation Type",
+      "sessionHint": "* An advisor will contact you to schedule a time",
       "region": "Your Location",
       "regionHint": "* Helps us arrange an advisor to contact you",
       "guests": "Number of Attendees",
@@ -2511,28 +2464,8 @@
       "mailFooter": "— Submitted via the OK PRIME Shirokane-Takanawa website form",
       "sessionOptions": [
         {
-          "value": "2026-11-20-taipei",
-          "label": "Fri, Nov 20, 2:00 PM — Taipei | WinnerLife Conference Room"
-        },
-        {
-          "value": "2026-11-21-tainan",
-          "label": "Sat, Nov 21, 2:00 PM — Tainan | Silks Place Tainan 2F"
-        },
-        {
-          "value": "2026-11-25-taipei",
-          "label": "Wed, Nov 25, 2:00 PM — Taipei | WinnerLife Conference Room"
-        },
-        {
-          "value": "2026-12-02-taipei",
-          "label": "Wed, Dec 2, 2:00 PM — Taipei | illumé Taipei"
-        },
-        {
-          "value": "2026-12-05-taipei",
-          "label": "Sat, Dec 5, 2:00 PM — Taipei | illumé Taipei"
-        },
-        {
-          "value": "2026-12-12-linkou",
-          "label": "Sat, Dec 12, 2:00 PM — Linkou | Sheraton Linkou"
+          "value": "private-consultation",
+          "label": "[Private Consultation Service]"
         }
       ],
       "regionOptions": [
