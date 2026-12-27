@@ -134,58 +134,6 @@ function RegionPanel({ region }) {
   );
 }
 
-function SeminarCard({ session }) {
-  const lenis = useLenis();
-
-  const goForm = (e) => {
-    e.preventDefault();
-    scrollToElementId(CONTACT_FORM_ID, lenis);
-    if (typeof window !== "undefined") {
-      window.history.replaceState(null, "", `#${CONTACT_FORM_ID}`);
-    }
-  };
-
-  return (
-    <article className="group flex flex-col border border-white/25 bg-white/5 transition hover:bg-white/10 md:flex-row">
-      <div className="relative h-44 w-full shrink-0 md:h-auto md:w-48 lg:w-56">
-        <Image
-          src={session.image}
-          alt=""
-          fill
-          className="object-cover"
-          sizes="224px"
-        />
-        <div className="absolute inset-0 bg-[#0d417b]/40" />
-      </div>
-      <div className="flex flex-1 flex-col justify-between p-6 md:p-8">
-        <div>
-          <p className="m-0 text-[10px] tracking-[0.3em] text-white/50">
-            {session.label}
-          </p>
-          <h3 className="m-0 mt-2 font-serif text-lg tracking-[0.08em] text-white md:text-xl">
-            {session.title}
-          </h3>
-          <ul className="m-0 mt-4 list-none space-y-2 p-0 text-sm text-white/80">
-            {session.dates.map((line) => (
-              <li key={line}>{line}</li>
-            ))}
-          </ul>
-        </div>
-        <div className="mt-6 flex justify-end">
-          <a
-            href={`#${CONTACT_FORM_ID}`}
-            onClick={goForm}
-            className="flex h-10 w-10 items-center justify-center border border-white/40 text-white transition group-hover:bg-white group-hover:text-[#0d417b]"
-            aria-label={session.ctaAria}
-          >
-            →
-          </a>
-        </div>
-      </div>
-    </article>
-  );
-}
-
 function FormField({ label, required, children, hint }) {
   return (
     <div className="space-y-2">
@@ -228,8 +176,6 @@ export default function ContactPage() {
   const highlights = t.raw("hero.highlights");
   const regions = t.raw("regions.items");
   const reasons = t.raw("reasons.items");
-  const sessions = t.raw("seminars.sessions");
-  const venues = t.raw("venues.items");
   const sessionOptions = t.raw("form.sessionOptions");
   const regionOptions = t.raw("form.regionOptions");
   const salutationOptions = t.raw("form.salutationOptions");
@@ -337,7 +283,7 @@ export default function ContactPage() {
           <p className="m-0 mb-4 text-[11px] tracking-[0.35em] text-white/70">
             {t("hero.eyebrow")}
           </p>
-          <h1 className="m-0 max-w-3xl font-serif text-3xl font-medium leading-snug tracking-[0.06em] text-white md:text-5xl lg:text-[3.25rem]">
+          <h1 className="m-0 max-w-3xl whitespace-pre-line font-serif text-3xl font-medium leading-snug tracking-[0.06em] text-white md:text-5xl lg:text-[3.25rem]">
             {t("hero.title")}
           </h1>
           <ul className="m-0 mt-8 max-w-2xl list-none space-y-2 p-0">
@@ -471,71 +417,10 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Seminars */}
-      <section
-        className="px-6 py-20 md:px-12 md:py-28"
-        style={{
-          background: `linear-gradient(180deg, ${NAVY_DEEP} 0%, ${NAVY} 100%)`,
-        }}
-      >
-        <div className="mx-auto max-w-[1100px]">
-          <p className="m-0 text-[10px] tracking-[0.35em] text-white/50">
-            {t("seminars.label")}
-          </p>
-          <h2 className="m-0 mt-3 font-serif text-2xl tracking-[0.1em] text-white md:text-3xl">
-            {t("seminars.heading")}
-          </h2>
-          <p className="m-0 mt-4 max-w-2xl text-sm leading-relaxed text-white/75">
-            {t("seminars.note")}
-          </p>
-          <div className="mt-12 space-y-4">
-            {sessions.map((session) => (
-              <SeminarCard key={session.title} session={session} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Venues */}
-      <section className="bg-white px-6 py-16 md:px-12 md:py-20">
-        <div className="mx-auto max-w-[900px]">
-          <h2 className="m-0 text-center font-serif text-xl tracking-[0.12em] text-gray-900 md:text-2xl">
-            {t("venues.heading")}
-          </h2>
-          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {venues.map((venue) => (
-              <div
-                key={venue.city}
-                className="rounded-sm border border-gray-200 bg-[#f7f8fa] p-6 shadow-sm md:p-8"
-              >
-                <h3 className="m-0 text-sm font-medium tracking-[0.1em] text-[#0d417b]">
-                  {venue.city}
-                </h3>
-                <p className="m-0 mt-3 text-sm leading-relaxed text-gray-600 whitespace-pre-line">
-                  {venue.address}
-                </p>
-              </div>
-            ))}
-          </div>
-          <p className="m-0 mt-10 text-center text-sm text-gray-500">
-            {t("venues.linePrefix")}{" "}
-            <Link
-              href="https://page.line.me/qoi6885d?oat_content=url&openQrModal=true"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#0d417b] underline underline-offset-4 hover:opacity-80"
-            >
-              {t("venues.lineLink")}
-            </Link>
-            {t("venues.lineSuffix")}
-          </p>
-        </div>
-      </section>
-
       {/* Form */}
       <section
         id={CONTACT_FORM_ID}
-        className="scroll-mt-28 bg-[#eef2f7] px-6 py-20 md:px-12 md:py-28"
+        className="scroll-mt-28 border-t border-gray-200 bg-[#eef2f7] px-6 py-20 md:px-12 md:py-28"
       >
         <div className="mx-auto max-w-[720px]">
           <div className="mb-10 text-center">

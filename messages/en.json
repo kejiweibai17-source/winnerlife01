@@ -2315,39 +2315,39 @@
       ]
     },
     "hero": {
-      "eyebrow": "▁ ▂ ▃ WinnerLife ◭ OK PRIME Shirokane-Takanawa ▃ ▂ ▁",
-      "title": "Japan Property Investment Seminar",
+      "eyebrow": "▁ ▂ ▃ WinnerLife × OK PRIME Shirokane-Takanawa ▃ ▂ ▁",
+      "title": "Shirokane-Takanawa, Minato City\nA Newly Built Whole-Building Investment",
       "watermark": "TOKYO LIVING",
       "highlights": [
-        "Clear entry requirements — overseas investors can legally plan Japanese property purchases",
-        "Prime Shinagawa and Minato City location with steady long-term living and rental demand",
-        "14 canal-side residences with ALSOK security and smart home features"
+        "A core Tokyo address for building an overseas property portfolio",
+        "Newly completed, with the entire building available to own outright",
+        "Residences plus a ground-floor office, for varied rental income potential"
       ],
-      "ctaPrimary": "Register Now",
-      "ctaLine": "One-on-One Chat on LINE",
+      "ctaPrimary": "Enquire About the Whole Building",
+      "ctaLine": "Chat Now on LINE",
       "tickerLabel": "NEWS",
       "tickerText": "⇝ [Private Consultation Service] now taking appointments — one-on-one at a time that suits you ⇜"
     },
     "intro": {
       "watermark": "PHILOSOPHY",
-      "title": "An In-Depth Look at the Latest in Minato City and Investment Trends",
+      "title": "From Buying Overseas to Owning a Whole Building",
       "paragraphs": [
-        "Covering key topics like Japanese real estate regulations, taxes and holding costs, we'll help you time your purchase of OK PRIME Shirokane-Takanawa, plan your portfolio and spread your risk.",
-        "Seminars are by reservation only, with limited seating. The WinnerLife team will walk you through the property's positioning, transit and neighborhood, equipment specifications and the process of buying property overseas."
+        "Mita in Minato City sits beside Keio University, within walking distance of Shirokane-Takanawa, Mita and JR Tamachi stations — three stations and five lines for an easy daily commute.",
+        "OK PRIME Shirokane-Takanawa is newly completed: five storeys above ground with 14 residences, finished in Japanese Mino-yaki tile. Investors can hold the entire building and let the units long-term by floor plan."
       ],
-      "urgency": "Seminars are by reservation only, with limited seating",
-      "cta": "Register Now"
+      "urgency": "Secure a core Tokyo address and add a whole building to your portfolio.",
+      "cta": "Enquire About the Whole Building"
     },
     "regions": {
       "label": "LOCATION",
       "heading": "A Mature, Well-Connected Core of Tokyo",
       "subheading": "West Tokyo: Shinagawa & Minato City — a central location offering both quality living and long-term asset value",
-      "cta": "Register Now",
+      "cta": "Enquire About the Whole Building",
       "items": [
         {
           "tag": "MINATO · SHIROKANE-TAKANAWA",
-          "title": "Shirokane-Takanawa | A Stable Canal-Side Asset",
-          "subtitle": "A 14-unit residence with open south-facing canal views and Urban Classic architecture",
+          "title": "Shirokane-Takanawa | A Residence in Minato City's University District",
+          "subtitle": "Beside the Keio University campus, three stations and five lines, with 14 units that can be let individually",
           "image": "/images/index/運河.png",
           "points": [
             "Shinagawa and Minato City redevelopment keeps upgrading the neighborhood",
@@ -2357,8 +2357,8 @@
           ],
           "propertiesLabel": "╭。✧ Property Highlights ✧。╮",
           "properties": [
-            "OK PRIME Shirokane-Takanawa | 14 canal-side units",
-            "Shinagawa & Tennozu area | ALSOK security",
+            "OK PRIME Shirokane-Takanawa | 14 units, whole building",
+            "Shinagawa area | ALSOK security",
             "Urban Classic exterior | Full smart features"
           ]
         },
@@ -2377,7 +2377,7 @@
           "properties": [
             "Shirokane-Takanawa, Mita & Tamachi — three stations",
             "Keio University district",
-            "Tennozu & Shinagawa shopping"
+            "Shinagawa shopping"
           ]
         }
       ]
@@ -2393,41 +2393,10 @@
         "Up-to-date regulatory and market insight so you can invest in Japanese property with confidence"
       ]
     },
-    "seminars": {
-      "label": "OK PRIME",
-      "heading": "[Japan | Property Investment Seminar]",
-      "note": "We currently offer a private consultation service by appointment. An advisor will arrange a one-on-one session at a time that suits you.",
-      "sessions": [
-        {
-          "label": "Minato City, Tokyo",
-          "title": "[Private Consultation Service]",
-          "image": "/images/concept/001.png",
-          "dates": [
-            "» By appointment · One-on-one",
-            "📍 WinnerLife",
-            "4F, No. 1, Sec. 4, Nanjing E. Rd., Songshan Dist., Taipei City",
-            "| An advisor will contact you to schedule a time"
-          ],
-          "ctaAria": "Book a private consultation"
-        }
-      ]
-    },
-    "venues": {
-      "heading": "— Consultation Location —",
-      "linePrefix": "Click to add the",
-      "lineLink": "WinnerLife official LINE account",
-      "lineSuffix": "for a one-on-one consultation",
-      "items": [
-        {
-          "city": "[Private Consultation Service]",
-          "address": "📍 WinnerLife\n4F, No. 1, Sec. 4, Nanjing E. Rd., Songshan Dist., Taipei City"
-        }
-      ]
-    },
     "form": {
-      "label": "REGISTRATION",
-      "heading": "Seminar Registration Form",
-      "note": "Please fill in the details below and we'll contact you within one business day to confirm your session.",
+      "label": "INQUIRY",
+      "heading": "Request Property Information",
+      "note": "Please fill in the details below and we'll be in touch within one business day.",
       "name": "Full Name",
       "salutation": "Title",
       "session": "Consultation Type",
@@ -2440,8 +2409,8 @@
       "contactTime": "Best Time to Reach You",
       "email": "Email",
       "remarks": "Additional Notes",
-      "remarksHint": "Feel free to include your LINE ID so we can send seminar updates",
-      "submit": "Submit Registration",
+      "remarksHint": "Feel free to include your LINE ID so we can reach you easily",
+      "submit": "Send",
       "submitting": "Submitting…",
       "selectPlaceholder": "Please select",
       "backHome": "Back to Home",
@@ -2449,12 +2418,12 @@
       "errorPhone": "Please enter a phone number of up to 10 digits",
       "errorSend": "Something went wrong. Please try again later, or contact us by phone or LINE.",
       "errorConfig": "Our email service isn't set up yet. Please call us or reach out on LINE.",
-      "successTitle": "Thank You for Registering",
-      "successBody": "Your registration has been submitted. We'll be in touch by phone, email or LINE shortly to confirm your session.",
-      "mailSubject": "[{project}] Seminar Registration",
+      "successTitle": "Thank You for Getting in Touch",
+      "successBody": "Your details have been sent. We'll be in touch by phone, email or LINE shortly.",
+      "mailSubject": "[{project}] Property Information Request",
       "mailName": "Name",
       "mailSalutation": "Title",
-      "mailSession": "Session",
+      "mailSession": "Enquiry",
       "mailRegion": "Location",
       "mailGuests": "Attendees",
       "mailPhone": "Phone",

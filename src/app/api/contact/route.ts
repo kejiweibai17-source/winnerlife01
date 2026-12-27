@@ -10,7 +10,7 @@ import {
 export const runtime = "nodejs";
 
 type ContactPayload = {
-  /** contact = /contact 說明會報名；landing = OK PRIME 落地頁預約 */
+  /** contact = /contact 索取物件資料；landing = OK PRIME 落地頁預約 */
   source?: "contact" | "landing";
   name?: string;
   salutation?: string;
@@ -136,10 +136,10 @@ export async function POST(request: Request) {
     source === "landing"
       ? `【OK PRIME 白金高輪】落地頁說明會預約 — ${name}`
       : locale === "jp"
-        ? `【${siteConfig.buildingName}】説明会申込 — ${name}`
+        ? `【${siteConfig.buildingName}】資料請求 — ${name}`
         : locale === "en"
-          ? `【${siteConfig.buildingName}】說明會報名（英文版）— ${name}`
-          : `【${siteConfig.buildingName}】說明會報名 — ${name}`;
+          ? `【${siteConfig.buildingName}】索取物件資料（英文版）— ${name}`
+          : `【${siteConfig.buildingName}】索取物件資料 — ${name}`;
 
   const sourceUrl =
     source === "landing"
@@ -165,11 +165,11 @@ export async function POST(request: Request) {
         ]
       : locale === "jp"
         ? [
-            "OK PRIME+ 白金高輪 説明会申込（公式サイト）",
+            "OK PRIME+ 白金高輪 資料請求（公式サイト）",
             "",
             `氏名: ${name}`,
             `敬称: ${salutation}`,
-            `セミナー: ${session}`,
+            `ご相談項目: ${session}`,
             `地域: ${region}`,
             `人数: ${guests}`,
             `電話: ${phone}`,
@@ -184,12 +184,12 @@ export async function POST(request: Request) {
           ]
         : [
             locale === "en"
-              ? "OK PRIME+ 白金高輪 說明會報名（官方網站・英文版）"
-              : "OK PRIME+ 白金高輪 說明會報名（官方網站）",
+              ? "OK PRIME+ 白金高輪 索取物件資料（官方網站・英文版）"
+              : "OK PRIME+ 白金高輪 索取物件資料（官方網站）",
             "",
             `姓名: ${name}`,
             `稱謂: ${salutation}`,
-            `報名場次: ${session}`,
+            `諮詢項目: ${session}`,
             `所在區域: ${region}`,
             `人數: ${guests}`,
             `電話: ${phone}`,

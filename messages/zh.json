@@ -2235,39 +2235,39 @@
       ]
     },
     "hero": {
-      "eyebrow": "▁ ▂ ▃ 忠訓地產 ◭ OK PRIME 白金高輪 ▃ ▂ ▁",
-      "title": "日本房產投資說明會",
+      "eyebrow": "▁ ▂ ▃ 忠訓地產 × OK PRIME 白金高輪 ▃ ▂ ▁",
+      "title": "東京港區・白金高輪\n全新整棟不動產投資專案",
       "watermark": "TOKYO LIVING",
       "highlights": [
-        "門檻清晰，海外投資人可依法規劃日本不動產",
-        "品川・港區核心地段，長期居住與租賃需求穩定",
-        "14戶運河水岸住宅，ALSOK 保全與智慧設備完備"
+        "東京核心地段，布局海外優質不動產",
+        "全新完工，整棟資產完整持有",
+        "住宅與一樓事務所，具多元租賃收益潛力"
       ],
-      "ctaPrimary": "立即報名",
-      "ctaLine": "LINE 一對一諮詢",
+      "ctaPrimary": "洽詢整棟購入",
+      "ctaLine": "LINE 即時洽詢",
       "tickerLabel": "NEWS",
       "tickerText": "⇝ 【私人諮詢服務】開放預約｜專員依您的時間一對一安排 ⇜"
     },
     "intro": {
       "watermark": "PHILOSOPHY",
-      "title": "深入解析東京港區最新動態與投資趨勢",
+      "title": "從海外置產，邁向整棟資產布局",
       "paragraphs": [
-        "涵蓋日本不動產法規、稅制與持有成本等重點資訊，協助您掌握 OK PRIME 白金高輪的入手時機，規劃資產佈局、分散風險。",
-        "說明會採預約報名制，座席有限。由忠訓地產專業團隊現場解析建案定位、交通生活圈、設備規格與海外置產流程。"
+        "東京港區三田鄰近慶應義塾大學，步行可至白金高輪站、三田站與 JR 田町站，三站五線便利日常通勤。",
+        "OK PRIME 白金高輪全新完工，地上五層規劃14戶住宅，外牆採用日本美濃燒磁磚。投資人可整棟持有，依房型規劃長期出租。"
       ],
-      "urgency": "說明會採預約報名制，座席有限",
-      "cta": "立即報名"
+      "urgency": "掌握東京核心地段，布局整棟不動產資產。",
+      "cta": "洽詢整棟購入"
     },
     "regions": {
       "label": "LOCATION",
       "heading": "發展成熟、交通便利的東京核心",
       "subheading": "西東京：品川・港區 — 兼具自住品質與長期資產價值的都心標的",
-      "cta": "立即報名",
+      "cta": "洽詢整棟購入",
       "items": [
         {
           "tag": "MINATO · SHIROKANE-TAKANAWA",
-          "title": "白金高輪｜運河水岸的穩健型資產",
-          "subtitle": "14戶大型住宅，南向運河開闊視野，Urban Classic 建築美學",
+          "title": "白金高輪｜東京港區的學區住宅",
+          "subtitle": "近慶應義塾大學校區，三站五線便利通勤，整棟14戶可分戶出租",
           "image": "/images/index/運河.png",
           "points": [
             "品川・港區再開發帶動，周邊機能持續升級",
@@ -2277,8 +2277,8 @@
           ],
           "propertiesLabel": "╭。✧ 建案亮點 ✧。╮",
           "properties": [
-            "OK PRIME 白金高輪｜14戶運河水岸",
-            "品川・天王洲生活圈｜ALSOK 保全",
+            "OK PRIME 白金高輪｜整棟14戶",
+            "品川生活圈｜ALSOK 保全",
             "Urban Classic 外觀｜智慧設備完備"
           ]
         },
@@ -2297,7 +2297,7 @@
           "properties": [
             "白金高輪・三田・田町 三站生活圈",
             "慶應義塾大學文教區",
-            "天王洲・品川商業設施"
+            "品川商業設施"
           ]
         }
       ]
@@ -2313,41 +2313,10 @@
         "掌握法規與市場資訊，讓您安穩投資日本不動產"
       ]
     },
-    "seminars": {
-      "label": "OK PRIME",
-      "heading": "【日本｜房產投資說明會】",
-      "note": "目前提供私人諮詢服務，採預約制，專員將依您方便的時間一對一安排。",
-      "sessions": [
-        {
-          "label": "東京．港區",
-          "title": "【私人諮詢服務】",
-          "image": "/images/concept/001.png",
-          "dates": [
-            "» 預約制・一對一諮詢",
-            "📍 忠訓地產",
-            "臺北市松山區南京東路四段1號4樓",
-            "｜時間由專員與您聯繫安排"
-          ],
-          "ctaAria": "預約私人諮詢服務"
-        }
-      ]
-    },
-    "venues": {
-      "heading": "— 諮詢地點 —",
-      "linePrefix": "點擊連結加入",
-      "lineLink": "忠訓地產 LINE 官方帳號",
-      "lineSuffix": "一對一諮詢",
-      "items": [
-        {
-          "city": "【私人諮詢服務】",
-          "address": "📍 忠訓地產\n臺北市松山區南京東路四段1號4樓"
-        }
-      ]
-    },
     "form": {
-      "label": "REGISTRATION",
-      "heading": "說明會報名表單",
-      "note": "請填寫以下資料，我們將於一個工作天內與您聯繫確認場次。",
+      "label": "INQUIRY",
+      "heading": "索取物件資料",
+      "note": "請填寫以下資料，我們將於一個工作天內與您聯繫。",
       "name": "您的大名",
       "salutation": "稱謂",
       "session": "諮詢服務項目",
@@ -2360,8 +2329,8 @@
       "contactTime": "方便聯繫時段",
       "email": "電子郵件（Email）",
       "remarks": "其他備註事項",
-      "remarksHint": "建議可留下 LINE ID，方便通知說明會相關事宜",
-      "submit": "送出報名資料",
+      "remarksHint": "建議可留下 LINE ID，方便後續聯繫",
+      "submit": "送出資料",
       "submitting": "送出中…",
       "selectPlaceholder": "請選擇",
       "backHome": "返回首頁",
@@ -2369,12 +2338,12 @@
       "errorPhone": "手機號碼請輸入 10 碼以內",
       "errorSend": "送出失敗，請稍後再試或來電／LINE 聯絡我們。",
       "errorConfig": "郵件服務尚未設定完成，請直接來電或透過 LINE 聯絡我們。",
-      "successTitle": "感謝您的報名",
-      "successBody": "報名資料已送出，我們將盡快以電話、Email 或 LINE 與您聯繫確認場次。",
-      "mailSubject": "【{project}】說明會報名",
+      "successTitle": "感謝您的來信",
+      "successBody": "資料已送出，我們將盡快以電話、Email 或 LINE 與您聯繫。",
+      "mailSubject": "【{project}】索取物件資料",
       "mailName": "姓名",
       "mailSalutation": "稱謂",
-      "mailSession": "報名場次",
+      "mailSession": "諮詢項目",
       "mailRegion": "所在區域",
       "mailGuests": "人數",
       "mailPhone": "電話",
